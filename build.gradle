@@ -42,3 +42,7 @@ allprojects {
     }
     group = 'androidx.media3'
 }
+
+ext {
+    mavenRepo = System.getProperty('user.home') + '/.m2/repository'
+}
