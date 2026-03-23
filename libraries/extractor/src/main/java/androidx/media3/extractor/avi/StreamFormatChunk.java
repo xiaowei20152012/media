@@ -126,12 +126,14 @@ import com.google.common.collect.ImmutableList;
       case 0x3234504d: // MP42
         return MimeTypes.VIDEO_MP42;
       case 0x3334504d: // MP43
+      case 0x33564944: // DIV3 — MS-MPEG4v3
+      case 0x33766964: // div3 — MS-MPEG4v3 (lowercase)
+      case 0x44495633: // 3VID — MS-MPEG4v3 alias
         return MimeTypes.VIDEO_MP43;
       case 0x34363248: // H264
       case 0x31637661: // avc1
       case 0x31435641: // AVC1
         return MimeTypes.VIDEO_H264;
-      case 0x44495633: // 3VID
       case 0x78766964: // divx
       case 0x58564944: // DIVX
       case 0x30355844: // DX50
